@@ -19,7 +19,7 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-8">
           <div>
-            <p className="text-lg font-semibold text-foreground">Vision Studio</p>
+            <p className="text-lg font-semibold text-foreground">Vidius Studio</p>
             <p className="mt-1 text-sm text-muted-foreground">
               Criativos comerciais em fluxo contínuo.
             </p>
@@ -49,7 +49,7 @@ export function Footer() {
 
         <div className="mt-10 pt-8 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-xs text-muted-foreground/60">
-            {new Date().getFullYear()} Vision Studio. Todos os direitos reservados.
+            {new Date().getFullYear()} Vidius Studio. Todos os direitos reservados.
           </p>
           <p className="text-xs text-muted-foreground/60">
             Feito por{" "}

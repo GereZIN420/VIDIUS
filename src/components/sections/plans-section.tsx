@@ -41,7 +41,7 @@ const plans = [
       "Análise dos melhores criativos",
       "Processo prioritário",
     ],
-    cta: "Falar com a Vision Studio",
+    cta: "Falar com a Vidius Studio",
     highlighted: false,
   },
 ];

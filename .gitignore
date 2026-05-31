@@ -30,3 +30,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Exclude large unused video files
+public/Videos/Comp 1.mov
+

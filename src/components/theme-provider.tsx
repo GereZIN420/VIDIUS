@@ -8,7 +8,7 @@ interface ThemeContextType {
 }
 
 const ThemeContext = createContext<ThemeContextType>({
-  theme: "light",
+  theme: "vantablack",
   toggleTheme: () => {},
 });
 
@@ -16,9 +16,9 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
   const [theme, setTheme] = useState<Theme>(() => {
     if (typeof window !== "undefined") {
       const stored = localStorage.getItem("vision-studio-theme") as Theme | null;
-      return stored || "light";
+      return stored || "vantablack";
     }
-    return "light";
+    return "vantablack";
   });
 
   useEffect(() => {

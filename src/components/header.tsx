@@ -50,7 +50,7 @@ export function Header() {
             }}
             className="text-lg font-semibold tracking-tight text-foreground"
           >
-            Vision Studio
+            Vidius Studio
           </a>
 
           <nav className="hidden md:flex items-center gap-8">

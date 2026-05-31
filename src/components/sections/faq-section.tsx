@@ -5,7 +5,7 @@ import { ChevronDown } from "lucide-react";
 const faqs = [
   {
     q: "Preciso ter fotos e vídeos profissionais?",
-    a: "Não necessariamente. Materiais bons melhoram o resultado, mas a Vision Studio consegue trabalhar com fotos, vídeos, logos, referências e descrições da campanha.",
+    a: "Não necessariamente. Materiais bons melhoram o resultado, mas a Vidius Studio consegue trabalhar com fotos, vídeos, logos, referências e descrições da campanha.",
   },
   {
     q: "Vocês publicam no Instagram?",
@@ -25,7 +25,7 @@ const faqs = [
   },
   {
     q: "Vocês fazem apenas vídeos?",
-    a: "Não. A Vision Studio entrega carrosséis, vídeos curtos, copies, locuções e variações criativas.",
+    a: "Não. A Vidius Studio entrega carrosséis, vídeos curtos, copies, locuções e variações criativas.",
   },
 ];
 

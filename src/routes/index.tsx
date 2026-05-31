@@ -23,9 +23,9 @@ import { FinalSection } from "@/components/sections/final-section";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Vision Studio — Criativos comerciais em fluxo contínuo" },
-      { name: "description", content: "Vision Studio transforma seus materiais em carrosséis, vídeos curtos, locuções e peças prontas para publicar ou anunciar." },
-      { property: "og:title", content: "Vision Studio — Criativos comerciais em fluxo contínuo" },
+      { title: "Vidius Studio — Criativos comerciais em fluxo contínuo" },
+      { name: "description", content: "Vidius Studio transforma seus materiais em carrosséis, vídeos curtos, locuções e peças prontas para publicar ou anunciar." },
+      { property: "og:title", content: "Vidius Studio — Criativos comerciais em fluxo contínuo" },
       { property: "og:description", content: "Produção recorrente de criativos comerciais para empresas." },
       { property: "og:type", content: "website" },
     ],

@@ -35,8 +35,16 @@ export function DeliveriesSection() {
               data-delay={0.05 * (i + 1)}
               className="group rounded-2xl border border-border bg-card/70 p-5 hover-lift"
             >
-              <div className="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-lg bg-muted">
-                <item.icon size={18} className="text-muted-foreground group-hover:text-accent transition-colors" />
+              <div className="relative mb-3 h-10 w-10 rounded-lg overflow-hidden flex items-center justify-center">
+                {/* Rotating Gradient Border */}
+                <div
+                  className="absolute inset-[-50%] bg-[conic-gradient(from_0deg,var(--color-primary),var(--color-accent),var(--color-primary))] animate-[spin_3s_linear_infinite]"
+                  style={{ animationDelay: `-${i * 0.35}s` }}
+                />
+                {/* Inner Icon Box */}
+                <div className="absolute inset-[1px] rounded-[7px] bg-muted/95 flex items-center justify-center z-10">
+                  <item.icon size={18} className="text-muted-foreground group-hover:text-accent transition-colors" />
+                </div>
               </div>
               <h3 className="text-sm font-semibold text-foreground">{item.title}</h3>
               <p className="mt-1.5 text-sm text-muted-foreground leading-relaxed">{item.desc}</p>

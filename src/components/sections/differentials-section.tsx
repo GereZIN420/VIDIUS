@@ -4,7 +4,7 @@ import { RefreshCw, Workflow, Shield, FlaskConical, Eye, FolderKanban, UserCheck
 const differentials = [
   { icon: RefreshCw, title: "Produção recorrente", desc: "Esteira mensal de criativos, sem interrupções." },
   { icon: Workflow, title: "Processo padronizado", desc: "Cada peça segue um fluxo claro, do briefing à entrega." },
-  { icon: Shield, title: "Menos dependência operacional", desc: "Sua equipe foca no negócio. A Vision Studio cuida da mídia." },
+  { icon: Shield, title: "Menos dependência operacional", desc: "Sua equipe foca no negócio. A Vidius Studio cuida da mídia." },
   { icon: FlaskConical, title: "Criativos prontos para teste", desc: "Variações para campanhas A/B e escala de anúncios." },
   { icon: Eye, title: "Consistência visual de marca", desc: "Identidade preservada em todas as entregas." },
   { icon: FolderKanban, title: "Entrega organizada", desc: "Pasta compartilhada com arquivos nomeados e prontos." },
@@ -23,7 +23,7 @@ export function DifferentialsSection() {
             Mais velocidade, mais volume, mais controle.
           </h2>
           <p data-animate data-delay="0.1" className="mt-3 text-muted-foreground">
-            A Vision Studio entrega o que equipes internais costumam demorar semanas para produzir.
+            A Vidius Studio entrega o que equipes internais costumam demorar semanas para produzir.
           </p>
         </div>
 

@@ -34,6 +34,11 @@ export function ProblemSection() {
 
   return (
     <section ref={ref} className="relative py-24 lg:py-32 noise-bg">
+      {/* Morphing gradient background */}
+      <div className="morphing-gradient-container opacity-[0.05]">
+        <div className="morphing-blob morphing-blob-purple" />
+        <div className="morphing-blob morphing-blob-blue" />
+      </div>
       <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-8">
         <div className="max-w-3xl">
           <h2

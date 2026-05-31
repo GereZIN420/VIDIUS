@@ -55,7 +55,7 @@ export function DiagnosisForm({ open, onOpenChange }: DiagnosisFormProps) {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
 
-    const text = `*Diagnóstico Vision Studio*%0A%0A*Nome:* ${formData.name}%0A*Empresa:* ${formData.company}%0A*WhatsApp:* ${formData.whatsapp}%0A*Instagram:* ${formData.instagram}%0A*Tipo de negócio:* ${formData.businessType}%0A*Criativos desejados/mês:* ${formData.quantity}%0A*Principal objetivo:* ${formData.objective}%0A%0A*Mensagem:*%0A${formData.message}`;
+    const text = `*Diagnóstico Vidius Studio*%0A%0A*Nome:* ${formData.name}%0A*Empresa:* ${formData.company}%0A*WhatsApp:* ${formData.whatsapp}%0A*Instagram:* ${formData.instagram}%0A*Tipo de negócio:* ${formData.businessType}%0A*Criativos desejados/mês:* ${formData.quantity}%0A*Principal objetivo:* ${formData.objective}%0A%0A*Mensagem:*%0A${formData.message}`;
 
     window.open(
       `https://wa.me/${WHATSAPP_NUMBER}?text=${text}`,
@@ -81,7 +81,7 @@ export function DiagnosisForm({ open, onOpenChange }: DiagnosisFormProps) {
               Solicitar diagnóstico
             </h2>
             <p className="text-sm text-muted-foreground mt-1">
-              Preencha para receber uma análise da Vision Studio.
+              Preencha para receber uma análise da Vidius Studio.
             </p>
           </div>
           <button

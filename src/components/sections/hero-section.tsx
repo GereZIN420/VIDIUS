@@ -58,7 +58,7 @@ export function HeroSection({ onDiagnosis }: { onDiagnosis: () => void }) {
               data-hero-animate
               className="mt-5 text-lg text-muted-foreground leading-relaxed"
             >
-              Você envia os materiais da sua marca. A Vision Studio transforma em
+              Você envia os materiais da sua marca. A Vidius Studio transforma em
               carrosséis, vídeos curtos, locuções e peças prontas para publicar ou
               anunciar.
             </p>
@@ -85,33 +85,35 @@ export function HeroSection({ onDiagnosis }: { onDiagnosis: () => void }) {
               {/* Carousel mockup */}
               <div
                 data-visual
-                className="absolute top-4 left-8 w-56 rounded-xl glass shadow-lg p-3 hover-lift"
+                className="absolute top-2 left-[-60px] w-[340px] rounded-xl glass shadow-lg p-3 hover-lift"
               >
-                <div className="aspect-[4/5] rounded-lg bg-gradient-to-br from-muted to-muted/50 flex flex-col items-center justify-center gap-2">
-                  <div className="w-20 h-20 rounded-full bg-accent/20 flex items-center justify-center">
-                    <div className="w-12 h-12 rounded-full bg-primary/30" />
-                  </div>
-                  <div className="w-32 h-2 rounded-full bg-muted-foreground/20" />
-                  <div className="w-24 h-2 rounded-full bg-muted-foreground/10" />
+                <div className="aspect-video rounded-lg overflow-hidden bg-muted flex items-center justify-center">
+                  <video
+                    src="/Videos/Video 1.mp4"
+                    autoPlay
+                    loop
+                    muted
+                    playsInline
+                    className="w-full h-full object-cover"
+                  />
                 </div>
-                <p className="mt-2 text-xs text-center text-muted-foreground font-medium">
-                  Carrossel Instagram
-                </p>
               </div>
 
               {/* Video mockup */}
               <div
                 data-visual
-                className="absolute top-24 right-0 w-40 rounded-xl glass shadow-lg p-2.5 hover-lift"
+                className="absolute top-32 right-[-60px] w-[340px] rounded-xl glass shadow-lg p-3 hover-lift"
               >
-                <div className="aspect-[9/16] rounded-lg bg-gradient-to-b from-muted to-muted/50 flex items-center justify-center">
-                  <div className="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center">
-                    <Play size={16} className="text-primary ml-0.5" />
-                  </div>
+                <div className="aspect-video rounded-lg overflow-hidden bg-muted flex items-center justify-center">
+                  <video
+                    src="/Videos/Video2.mp4"
+                    autoPlay
+                    loop
+                    muted
+                    playsInline
+                    className="w-full h-full object-cover"
+                  />
                 </div>
-                <p className="mt-1.5 text-[10px] text-center text-muted-foreground font-medium">
-                  Vídeo 9:16
-                </p>
               </div>
 
               {/* Drive folder mockup */}

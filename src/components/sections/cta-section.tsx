@@ -12,7 +12,7 @@ export function CTASection({ onDiagnosis }: { onDiagnosis: () => void }) {
           Transforme seus materiais parados em criativos comerciais.
         </h2>
         <p data-animate data-delay="0.1" className="mt-4 text-muted-foreground text-lg leading-relaxed">
-          Se sua empresa já tem produto, oferta e materiais básicos, a Vision Studio
+          Se sua empresa já tem produto, oferta e materiais básicos, a Vidius Studio
           transforma isso em mídia pronta para circular.
         </p>
         <div data-animate data-delay="0.2" className="mt-8">
